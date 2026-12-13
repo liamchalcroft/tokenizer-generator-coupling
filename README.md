@@ -166,13 +166,14 @@ batch, from `scripts/sample_trajectories.py`; each `<cell>.npz` stores the decod
 ## Citation
 
 ```bibtex
-@inproceedings{chalcroft2026coupling,
-  title     = {Tokenizer-Generator Coupling in Medical Image Generation},
-  author    = {Chalcroft, Liam},
-  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2026)},
-  year      = {2026},
-  eprint    = {2608.07713},
-  archivePrefix = {arXiv}
+@inproceedings{chalcroft2026tokenizer,
+  title         = {Tokenizer-Generator Coupling in Medical Image Generation},
+  author        = {Chalcroft, Liam},
+  booktitle     = {Advances in Neural Information Processing Systems},
+  year          = {2026},
+  eprint        = {2608.07713},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 ```
 
