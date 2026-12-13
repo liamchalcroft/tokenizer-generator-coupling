@@ -6,7 +6,7 @@ authors:
   - given-names: Liam
     family-names: Chalcroft
     email: liamchalcroft@gmail.com
-    affiliation: Prospectral
+    affiliation: University College London
 license: MIT
 url: "https://arxiv.org/abs/2608.07713"
 identifiers:
@@ -24,7 +24,7 @@ preferred-citation:
   authors:
     - given-names: Liam
       family-names: Chalcroft
-      affiliation: Prospectral
+      affiliation: University College London
   collection-title: "Advances in Neural Information Processing Systems"
   conference:
     name: "NeurIPS 2026"
